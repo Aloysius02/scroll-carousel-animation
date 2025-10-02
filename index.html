@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>Infinite Carousel</title>
+
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <!-- === Navigation === -->
+        <nav>
+            <div class="logo">
+                <p>Gallery</p>
+            </div>
+            <div class="nav-items">
+                <p>Home</p>
+                <p>Projects</p>
+                <p>About</p>
+                <p>Contact</p>
+            </div>
+        </nav>
+
+        <!-- === Slider === -->
+        <div class="slider">
+            <!-- Slide Background Image -->
+            <div class="slide">
+                <div class="slide-bg-img">
+                    <img src="./images/img1.jpg" alt="Background Image" />
+                </div>
+            </div>
+
+            <!-- Slide Center Image -->
+            <div class="slide-center-img">
+                <div class="slide-center-img-wrapper">
+                    <img src="./images/img1.jpg" alt="Main Display Image" />
+                </div>
+            </div>
+
+            <!-- Slide Details -->
+            <div class="slide-detail">
+                <div class="slide-title">
+                    <h1>Urban Streets</h1>
+                </div>
+                <div class="slide-description">
+                    <p>City street culture</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- === Footer === -->
+        <footer>
+            <p>All Projects</p>
+            <div class="slider-counter">
+                <div class="count">
+                    <p>1</p>
+                </div>
+                <p>/</p>
+                <p>10</p>
+            </div>
+        </footer>
+
+        <!-- === Scripts === -->
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
